@@ -1,0 +1,22 @@
+数据库名："userinfo"
+表名："users"	字符集：utf8mb4	排序规则：utf8mb4_0900_ai_ci
+
+名  			类型  		长度  		小数点  		允许空值
+"id" 			"varchar" 		"255" 		"0" 			"×"
+"email" 		"varchar"		"255" 		"0" 			"×"
+"username" 	"varchar" 		"255" 		"0" 			"×"
+"password" 	"varchar" 		"255" 		"0" 			"×"
+"type" 		"varchar" 		"255" 		"0" 			"√"
+"avatar_url" 	"varchar" 		"255" 		"0" 			"√"
+
+主键："id"
+"type"默认NULL
+"avatar_url"默认NULL
+
+当前数据：（自己测试可以不加）
+id			email	username		password	type		avatar_url
+00000000001	Admin	开发者账户 	root		admin	http://localhost:9990/public/image/user/00000000001.jpg
+00000000002	TEST	   	TEST			root		admin	http://localhost:9990/public/image/user/00000000002.jpg
+00000000003	TEST2	TEST2		root		admin	http://localhost:9990/public/image/user/00000000003.jpg
+69256325059	123		123			1234		
+
