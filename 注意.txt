@@ -1,0 +1,3 @@
+HiHome为前端
+HiHomeData为旧服务器（包含完整功能，可正常运行）
+Server为Spring boot项目下的服务器（未完成，可正常运行）
